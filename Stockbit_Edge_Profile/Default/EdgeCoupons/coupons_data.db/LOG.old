@@ -1,0 +1,5 @@
+2026/08/03-09:47:48.272 4410 Creating DB c:\Users\yohan\OneDrive\Documents\GitHub\Stock_data_Analysis\Stockbit_Edge_Profile\Default\EdgeCoupons/coupons_data.db since it was missing.
+2026/08/03-09:47:48.284 4410 Reusing MANIFEST c:\Users\yohan\OneDrive\Documents\GitHub\Stock_data_Analysis\Stockbit_Edge_Profile\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
+2026/08/03-09:47:48.955 3ef4 Level-0 table #5: started
+2026/08/03-09:47:48.967 3ef4 Level-0 table #5: 683161 bytes OK
+2026/08/03-09:47:48.970 3ef4 Delete type=0 #3
